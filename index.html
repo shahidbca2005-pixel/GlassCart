@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlassCart | Premium Shopping</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Decoration -->
+    <div class="background-circle circle-one"></div>
+    <div class="background-circle circle-two"></div>
+    <div class="background-circle circle-three"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar glass">
+
+        <div class="logo">
+            <i class="fa-solid fa-bag-shopping"></i>
+            Glass<span>Cart</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#products">Products</a>
+            <a href="#offers">Offers</a>
+        </nav>
+
+        <div class="nav-actions">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="product-search" placeholder="Search products...">
+            </div>
+            <a href="wishlist.html" class="wishlist-nav">
+             <i class="fa-solid fa-heart"></i>
+            </a>
+          <a href="cart.html" class="cart">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span id="cart-count">0</span>
+</a>
+
+            <div class="profile">
+                <i class="fa-solid fa-user"></i>
+            </div>
+        </div>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="tagline">✨ THE FUTURE OF ONLINE SHOPPING</p>
+
+            <h1>
+                Discover Your
+                <span>Perfect Style.</span>
+            </h1>
+
+            <p class="hero-description">
+                Experience shopping like never before.
+                Explore premium products, exclusive collections
+                and amazing deals — all in one place.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#products" class="primary-btn">
+                    Shop Now <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="#categories" class="secondary-btn">
+                    Explore Categories
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <h3>10K+</h3>
+                    <p>Happy Customers</p>
+                </div>
+
+                <div>
+                    <h3>500+</h3>
+                    <p>Premium Products</p>
+                </div>
+
+                <div>
+                    <h3>4.9★</h3>
+                    <p>Customer Rating</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hero-image glass">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900" alt="Premium Red Sneakers">
+
+            <div class="floating-card">
+                <i class="fa-solid fa-fire"></i>
+                <div>
+                    <h4>Trending Now</h4>
+                    <p>Discover new arrivals</p>
+                </div>
+            </div>
+
+            <div class="discount-card">
+                <h3>30% OFF</h3>
+                <p>Limited Time Offer</p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Categories Section -->
+    <section class="categories section" id="categories">
+
+        <div class="section-heading">
+            <div>
+                <p class="small-heading">EXPLORE COLLECTIONS</p>
+                <h2>Shop By Category</h2>
+            </div>
+
+            <a href="#products" class="view-all">
+                View All <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+        <div class="category-grid">
+
+            <div class="category-card glass">
+                <i class="fa-solid fa-shirt"></i>
+                <h3>Fashion</h3>
+                <p>Explore Clothing</p>
+            </div>
+
+            <div class="category-card glass">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <h3>Electronics</h3>
+                <p>Latest Gadgets</p>
+            </div>
+
+            <div class="category-card glass">
+                <i class="fa-solid fa-shoe-prints"></i>
+                <h3>Footwear</h3>
+                <p>Step Into Style</p>
+            </div>
+
+            <div class="category-card glass">
+                <i class="fa-solid fa-clock"></i>
+                <h3>Accessories</h3>
+                <p>Complete Your Look</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Products Section -->
+    <section class="products section" id="products">
+
+        <div class="section-heading">
+            <div>
+                <p class="small-heading">HANDPICKED FOR YOU</p>
+                <h2>Featured Products</h2>
+            </div>
+
+            <a href="#products" class="view-all">
+                Explore More <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+        <div id="no-results" class="no-results">
+        <i class="fa-solid fa-box-open"></i>
+         <h3>No Products Found!</h3>
+        <p>Sorry, we couldn't find any products matching your search.</p>
+        </div>
+        <div class="product-grid">
+
+            <!-- Product 1 -->
+            <div class="product-card glass">
+
+                <div class="product-image">
+                    <span class="badge">BESTSELLER</span>
+                    <i class="fa-regular fa-heart wishlist"></i>
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" alt="Nike Sneakers">
+                </div>
+
+                <div class="product-info">
+                    <p class="product-category">Footwear</p>
+                    <h3>Premium Running Shoes</h3>
+
+                    <div class="rating">
+                        ★★★★★ <span>(120 Reviews)</span>
+                    </div>
+
+                    <div class="price-row">
+                        <h3>₹2,499</h3>
+                        <del>₹3,999</del>
+                        <button class="add-to-cart"
+                         data-name="Premium Running Shoes"
+                          data-price="2499"
+                         type="button">
+                         <i class="fa-solid fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Product 2 -->
+            <div class="product-card glass">
+
+                <div class="product-image">
+                    <span class="badge new">NEW</span>
+                    <i class="fa-regular fa-heart wishlist"></i>
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Premium Watch">
+                </div>
+
+                <div class="product-info">
+                    <p class="product-category">Accessories</p>
+                    <h3>Classic Luxury Watch</h3>
+
+                    <div class="rating">
+                        ★★★★★ <span>(85 Reviews)</span>
+                    </div>
+
+                    <div class="price-row">
+                        <h3>₹3,199</h3>
+                        <del>₹4,499</del>
+                        <button class="add-to-cart"
+                          data-name="Classic Luxury Watch"
+                          data-price="3199"
+                         type="button">
+                     <i class="fa-solid fa-plus"></i>
+                    </button>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="product-card glass">
+
+                <div class="product-image">
+                    <span class="badge sale">SALE</span>
+                    <i class="fa-regular fa-heart wishlist"></i>
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600" alt="Headphones">
+                </div>
+
+                <div class="product-info">
+                    <p class="product-category">Electronics</p>
+                    <h3>Wireless Headphones</h3>
+
+                    <div class="rating">
+                        ★★★★★ <span>(210 Reviews)</span>
+                    </div>
+
+                    <div class="price-row">
+                        <h3>₹1,899</h3>
+                        <del>₹2,999</del>
+                       <button class="add-to-cart"
+                       data-name="Wireless Headphones"
+                      data-price="1899"
+                      type="button">
+                     <i class="fa-solid fa-plus"></i>
+                       </button>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Product 4 -->
+            <div class="product-card glass">
+
+                <div class="product-image">
+                    <span class="badge">POPULAR</span>
+                    <i class="fa-regular fa-heart wishlist"></i>
+                    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600" alt="Camera">
+                </div>
+
+                <div class="product-info">
+                    <p class="product-category">Electronics</p>
+                    <h3>Vintage Digital Camera</h3>
+
+                    <div class="rating">
+                        ★★★★★ <span>(95 Reviews)</span>
+                    </div>
+
+                    <div class="price-row">
+                        <h3>₹5,499</h3>
+                        <del>₹6,999</del>
+                        <button class="add-to-cart"
+                     data-name="Vintage Digital Camera"
+                      data-price="5499"
+                     type="button">
+                    <i class="fa-solid fa-plus"></i>
+                    </button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Offer Section -->
+    <section class="offer-section section" id="offers">
+
+        <div class="offer-box glass">
+
+            <div class="offer-content">
+                <p class="small-heading">EXCLUSIVE DEAL</p>
+
+                <h2>Upgrade Your Lifestyle.</h2>
+
+                <p>
+                    Get amazing deals on premium collections.
+                    Don't miss out on our special seasonal offers.
+                </p>
+
+                <a href="#products" class="primary-btn">
+                    Grab The Deal <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="offer-icon">
+                <i class="fa-solid fa-gift"></i>
+                <h2>50% OFF</h2>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Newsletter Section -->
+    <section class="newsletter section">
+
+        <div class="newsletter-box glass">
+            <h2>Stay Updated With Us</h2>
+
+            <p>
+                Subscribe to receive exclusive offers,
+                latest products and special discounts.
+            </p>
+
+            <div class="newsletter-input">
+                <input type="email" placeholder="Enter your email address">
+                <button>Subscribe</button>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <div class="logo">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    Glass<span>Cart</span>
+                </div>
+
+                <p>
+                    Redefining your shopping experience
+                    with style, quality and innovation.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#products">Products</a>
+            </div>
+
+            <div>
+                <h3>Customer Support</h3>
+                <a href="#">Contact Us</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+
+            <div>
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 GlassCart. All Rights Reserved.
+        </div>
+
+    </footer>
+        <script src="cart.js"></script>
+        <script src="wishlist.js"></script>
+        <script src="search.js"></script>
+</body>
+</html>

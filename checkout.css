@@ -1,0 +1,246 @@
+/* GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background: linear-gradient(135deg, #10152f, #18284a);
+    overflow-x: hidden;
+}
+
+/* BACKGROUND EFFECTS */
+
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    filter: blur(120px);
+    z-index: -1;
+}
+
+body::before {
+    background: #7548ff;
+    top: -100px;
+    left: -100px;
+}
+
+body::after {
+    background: #00c6ff;
+    bottom: -100px;
+    right: -100px;
+}
+
+/* NAVBAR */
+
+.checkout-navbar {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    background: rgba(255,255,255,0.04);
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.logo i,
+.logo span {
+    color: #61d5ff;
+}
+
+.logo i {
+    margin-right: 8px;
+}
+
+.back-cart {
+    color: #61d5ff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* MAIN CONTAINER */
+
+.checkout-container {
+    width: 85%;
+    max-width: 1200px;
+    margin: 60px auto;
+}
+
+.checkout-container h1 {
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #aab5d1;
+    margin-bottom: 35px;
+}
+
+/* CHECKOUT LAYOUT */
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+/* CHECKOUT FORM */
+
+.checkout-form {
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.12);
+    backdrop-filter: blur(20px);
+}
+
+.checkout-form h2 {
+    margin-bottom: 25px;
+}
+
+.checkout-form h2 i {
+    color: #61d5ff;
+    margin-right: 10px;
+}
+
+.input-group {
+    margin-bottom: 22px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.15);
+    background: rgba(255,255,255,0.06);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+    border-color: #61d5ff;
+}
+
+.input-group input::placeholder,
+.input-group textarea::placeholder {
+    color: #aab5d1;
+}
+
+.input-group textarea {
+    height: 110px;
+    resize: vertical;
+}
+
+/* PLACE ORDER BUTTON */
+
+.place-order-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #61d5ff, #00a8e8);
+    color: #10152f;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.place-order-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,198,255,0.3);
+}
+
+/* ORDER SUMMARY */
+
+.checkout-summary {
+    padding: 28px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.12);
+    backdrop-filter: blur(20px);
+    position: sticky;
+    top: 25px;
+}
+
+.checkout-summary h2 {
+    margin-bottom: 25px;
+}
+
+.checkout-summary hr {
+    border: none;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    margin: 22px 0;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.summary-total span:last-child {
+    color: #61d5ff;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 800px) {
+
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-container {
+        width: 90%;
+        margin: 35px auto;
+    }
+
+    .checkout-container h1 {
+        font-size: 28px;
+    }
+
+    .checkout-navbar {
+        padding: 20px 5%;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .back-cart {
+        font-size: 12px;
+    }
+
+}

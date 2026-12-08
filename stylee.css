@@ -1,0 +1,506 @@
+
+/* ============================
+   GLOBAL STYLING
+============================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    color: white;
+    overflow-x: hidden;
+    background: #10152f;
+}
+
+/* ============================
+   MESH GRADIENT BACKGROUND
+============================ */
+
+.mesh-background {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    z-index: -1;
+
+    background:
+        radial-gradient(ellipse at 15% 20%, rgba(117,72,255,0.8), transparent 40%),
+        radial-gradient(ellipse at 85% 15%, rgba(0,198,255,0.6), transparent 40%),
+        radial-gradient(ellipse at 50% 90%, rgba(255,78,205,0.5), transparent 45%),
+        linear-gradient(135deg, #10152f, #18284a, #10152f);
+}
+
+.mesh-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(90px);
+    opacity: 0.65;
+    animation: meshMove 12s ease-in-out infinite alternate;
+}
+
+.orb-one {
+    width: 350px;
+    height: 350px;
+    background: #7548ff;
+    top: -100px;
+    left: -100px;
+}
+
+.orb-two {
+    width: 400px;
+    height: 400px;
+    background: #00c6ff;
+    top: 20%;
+    right: -150px;
+    animation-delay: 2s;
+}
+
+.orb-three {
+    width: 350px;
+    height: 350px;
+    background: #ff4ecd;
+    bottom: -150px;
+    left: 20%;
+    animation-delay: 4s;
+}
+
+.orb-four {
+    width: 250px;
+    height: 250px;
+    background: #4169e1;
+    bottom: 10%;
+    right: 15%;
+    animation-delay: 3s;
+}
+
+@keyframes meshMove {
+
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(60px, -50px) scale(1.15);
+    }
+
+    100% {
+        transform: translate(-40px, 60px) scale(0.9);
+    }
+}
+
+/* ============================
+   MAIN CONTAINER
+============================ */
+
+.page-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 20px;
+}
+
+/* ============================
+   BRAND
+============================ */
+
+.brand {
+    margin-bottom: 25px;
+}
+
+.brand a {
+    text-decoration: none;
+    color: white;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.brand i {
+    color: #61d5ff;
+    margin-right: 8px;
+}
+
+.brand span {
+    color: #61d5ff;
+}
+
+/* ============================
+   AUTHENTICATION CARD
+============================ */
+
+.auth-card {
+    width: 100%;
+    max-width: 460px;
+    padding: 38px;
+    border-radius: 25px;
+
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.35),
+        inset 0 1px 1px rgba(255, 255, 255, 0.15);
+
+    animation: cardAppear 0.8s ease;
+}
+
+@keyframes cardAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ============================
+   HEADER
+============================ */
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.brand-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 20px;
+
+    background: linear-gradient(135deg, #61d5ff, #7548ff);
+
+    box-shadow: 0 10px 30px rgba(97, 213, 255, 0.3);
+}
+
+.brand-icon i {
+    font-size: 27px;
+    color: #10152f;
+}
+
+.auth-header h1 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.auth-header p {
+    color: #c0cbe1;
+    font-size: 12px;
+}
+
+/* ============================
+   LOGIN SIGNUP TOGGLE
+============================ */
+
+.toggle-container {
+    display: flex;
+    padding: 5px;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.2);
+    margin-bottom: 28px;
+}
+
+.toggle-btn {
+    width: 50%;
+    padding: 12px;
+    border: none;
+    border-radius: 9px;
+    color: #c0cbe1;
+    background: transparent;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-btn.active {
+    background: linear-gradient(100deg, #61d5ff, #8a8bff);
+    color: #10152f;
+    box-shadow: 0 5px 20px rgba(97, 213, 255, 0.2);
+}
+
+/* ============================
+   FORM
+============================ */
+
+.auth-form {
+    width: 100%;
+}
+
+.input-group {
+    margin-bottom: 19px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 9px;
+    color: #e3e9fa;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    height: 50px;
+    border-radius: 11px;
+
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    transition: 0.3s;
+}
+
+.input-box:focus-within {
+    border-color: #61d5ff;
+    box-shadow: 0 0 0 3px rgba(97, 213, 255, 0.12);
+}
+
+.input-box > i:first-child {
+    color: #61d5ff;
+    font-size: 15px;
+    margin-right: 12px;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 12px;
+}
+
+.input-box input::placeholder {
+    color: #9baac8;
+}
+
+.password-toggle {
+    color: #aebbd5;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 10px;
+}
+
+/* ============================
+   FORM OPTIONS
+============================ */
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px 0 23px;
+    font-size: 10px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #c0cbe1;
+}
+
+.remember input,
+.terms input {
+    accent-color: #61d5ff;
+}
+
+.form-options a,
+.switch-text a {
+    color: #61d5ff;
+    text-decoration: none;
+}
+
+.form-options a:hover,
+.switch-text a:hover {
+    text-decoration: underline;
+}
+
+/* ============================
+   TERMS
+============================ */
+
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 10px;
+    color: #c0cbe1;
+    margin: 5px 0 22px;
+}
+
+/* ============================
+   SUBMIT BUTTON
+============================ */
+
+.submit-btn {
+    width: 100%;
+    height: 51px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    border: none;
+    border-radius: 11px;
+
+    background: linear-gradient(100deg, #61d5ff, #8b8bff);
+    color: #10152f;
+
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(97, 213, 255, 0.3);
+}
+
+.submit-btn i {
+    transition: 0.3s;
+}
+
+.submit-btn:hover i {
+    transform: translateX(5px);
+}
+
+/* ============================
+   DIVIDER
+============================ */
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 25px 0;
+    color: #aebbd5;
+    font-size: 9px;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.18);
+}
+
+/* ============================
+   GOOGLE BUTTON
+============================ */
+
+.social-btn {
+    width: 100%;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 10px;
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-btn i {
+    margin-right: 10px;
+    font-size: 15px;
+}
+
+.social-btn:hover {
+    background: rgba(255, 255, 255, 0.16);
+}
+
+/* ============================
+   SWITCH TEXT
+============================ */
+
+.switch-text {
+    text-align: center;
+    color: #c0cbe1;
+    font-size: 11px;
+    margin-top: 25px;
+}
+
+.switch-text a {
+    font-weight: 600;
+}
+
+/* ============================
+   HIDE FORM
+============================ */
+
+.hidden {
+    display: none;
+}
+
+/* ============================
+   FOOTER
+============================ */
+
+.footer-text {
+    margin-top: 25px;
+    color: #aebbd5;
+    font-size: 10px;
+    text-align: center;
+}
+
+/* ============================
+   RESPONSIVE DESIGN
+============================ */
+
+@media (max-width: 500px) {
+
+    .auth-card {
+        padding: 27px 20px;
+    }
+
+    .auth-header h1 {
+        font-size: 23px;
+    }
+
+    .brand a {
+        font-size: 25px;
+    }
+
+    .form-options {
+        font-size: 9px;
+    }
+
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
