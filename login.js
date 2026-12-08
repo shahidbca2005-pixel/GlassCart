@@ -179,14 +179,18 @@ loginForm.addEventListener("submit", function(event) {
 
     }
 
-
     // VERIFY LOGIN DETAILS
-    if (user.email === email && user.password === password) {
+if (user.email === email && user.password === password) {
+
+    sessionStorage.setItem("glassCartLoggedIn", "true");
 
     window.location.href = "transition.html";
 
-}
 
+
+
+
+}
      else {
 
         alert("Incorrect email or password!");
